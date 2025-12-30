@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typoglycemia Reader</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Typoglycemia Reader</h1>
+            <p class="subtitle">Explore the fascinating world of human text recognition</p>
+        </header>
+        
+        <section class="info-section">
+            <h2>About Typoglycemia</h2>
+            <p>The scrambler leverages several psychological and cognitive science concepts:</p>
+            <ul>
+                <li><strong>Typoglycemia</strong> - The mind's ability to decipher words even when middle letters are scrambled or substituted, as long as the first and last letters remain in place.</li>
+                <li><strong>Parallel Distributed Processing (PDP)</strong> - Our visual word recognition system processes multiple letters simultaneously rather than sequentially.</li>
+                <li><strong>Top-down Processing</strong> - Our brains use contextual cues and prior knowledge to fill in gaps when reading.</li>
+                <li><strong>Gestalt Principles</strong> - We perceive wholes rather than just individual parts, allowing recognition based on overall word structure.</li>
+            </ul>
+            <p>This demonstrates how our brains can recognize words based on their overall shape, letter positions, and familiar patterns, even when individual letters are replaced with numbers or symbols.</p>
+        </section>
+        
+        <section class="input-section">
+            <label for="input-text">Enter your text to experience typoglycemia:</label>
+            <textarea id="input-text" placeholder="Type your sentence here to see how our brain processes scrambled text..."></textarea>
+        </section>
+        
+        <button id="scramble-btn">Scramble Text</button>
+        
+        <section class="output-section">
+            <label for="output-text">Scrambled result (still readable thanks to typoglycemia):</label>
+            <textarea id="output-text" readonly></textarea>
+        </section>
+        
+        <section class="examples">
+            <h3>Example:</h3>
+            <p><strong>Input:</strong> Accept the situation and move on with smile no matter whatever the smile is real or fake because no one really cares</p>
+            <p><strong>Output:</strong> 4CC3P7 7H3 517U4710N 4ND M0V3 0N W17H 5M1L3 N0 M4773R WH473V3R 7H3 5M1L3 15 R34L 0R F4K3 B3C4U53 N0 0N3 R34LLY C4R35</p>
+        </section>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

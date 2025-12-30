@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Merriweather', 'Georgia', 'Times New Roman', serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #2c2c2c;
+    line-height: 1.7;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 95%;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+    background: #f9f5eb; /* Book-like cream color */
+    border-radius: 8px;
+    padding: 40px;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e8dcc5;
+    
+
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #d9cda3;
+    position: relative;
+}
+
+h1 {
+    color: #4a3c27;
+    font-size: 3.2rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.subtitle {
+    color: #7d6b4e;
+    font-size: 1.3rem;
+    font-style: italic;
+    margin: 0;
+    font-weight: 300;
+}
+
+.info-section {
+    background: #f0e8d6;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    border-left: 4px solid #8b7355;
+}
+
+.info-section h2 {
+    color: #4a3c27;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.info-section p {
+    margin-bottom: 15px;
+    color: #5a4d3f;
+}
+
+.info-section ul {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.info-section li {
+    margin-bottom: 10px;
+    color: #5a4d3f;
+}
+
+.input-section, .output-section {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #4a3c27;
+}
+
+textarea {
+    width: 100%;
+    padding: 18px;
+    border: 1px solid #d9cda3;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-family: 'Merriweather', 'Georgia', 'Times New Roman', serif;
+    resize: vertical;
+    min-height: 120px;
+    background: #fffdf9;
+    color: #2c2c2c;
+    transition: border-color 0.3s;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #8b7355;
+    box-shadow: 0 0 0 3px rgba(139, 115, 85, 0.2);
+}
+
+#scramble-btn {
+    width: 100%;
+    padding: 18px;
+    background: #8b7355;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+    font-family: 'Merriweather', 'Georgia', 'Times New Roman', serif;
+    letter-spacing: 0.5px;
+    position: relative;
+    overflow: hidden;
+}
+
+#scramble-btn:hover {
+    background: #7a6448;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 115, 85, 0.3);
+}
+
+#scramble-btn:active {
+    transform: translateY(0);
+}
+
+#scramble-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: 0.5s;
+}
+
+#scramble-btn:hover::before {
+    left: 100%;
+}
+
+.examples {
+    background: #f0e8d6;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #a69473;
+}
+
+.examples h3 {
+    color: #4a3c27;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.examples p {
+    margin-bottom: 12px;
+    color: #5a4d3f;
+    line-height: 1.6;
+}
+
+.examples strong {
+    color: #6d5a43;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 20px;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    .subtitle {
+        font-size: 1.1rem;
+    }
+    
+    textarea {
+        padding: 15px;
+    }
+}
+
+/* Media queries for larger screens to utilize more space */
+@media (min-width: 1200px) {
+    .container {
+        max-width: 90%;
+        padding: 50px;
+    }
+}
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 85%;
+        padding: 60px;
+    }
+}
+
+@media (min-width: 1600px) {
+    .container {
+        max-width: 75%;
+        padding: 70px;
+    }
+}
